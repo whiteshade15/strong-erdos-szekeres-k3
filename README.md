@@ -1,16 +1,24 @@
-# Strong Erdős–Szekeres property for 3-graphs: f_sES(3) = 10
+# Strong Erdős–Szekeres property: f_sES(3) = 10, and fewer edges for k ≥ 34
 
 A 3-graph H = (V, E) (a set E of 3-element subsets of a finite set V) has the **strong
 Erdős–Szekeres property** if for **every** pair of linear orders <₁, <₂ of V there is an edge on
 which <₂ induces either the same order as <₁ or its reverse. Let f_sES(3) be the minimum number of
 edges of a 3-graph with this property. The Erdős–Szekeres theorem (every sequence of 5 distinct
 numbers has a monotone subsequence of length 3) shows that the complete 3-graph K₅⁽³⁾ has it, so
-f_sES(3) ≤ C(5,3) = 10.
+f_sES(3) ≤ C(5,3) = 10. For k-graphs, f_sES(k) is defined in the same way, with edges of size k.
 
 Jiang, Lamaison and Ouyang (Question 5.4 of the paper below) ask whether
 f_sES(k) = C((k−1)²+1, k) for every k, that is, whether more vertices can ever save edges.
 
-## Result
+## Results
+
+- **k = 3: yes.** f_sES(3) = 10. Computer-assisted proof, below.
+- **Every k ≥ 34: no.** f_sES(k) < C((k−1)²+1, k): with more vertices, fewer edges are enough. The proof
+  is short (a probabilistic argument, plus an exact computer check for 34 ≤ k ≤ 299) and is in
+  [LARGE_K.md](LARGE_K.md), with two related bounds.
+- **4 ≤ k ≤ 33: open**, as far as we know.
+
+## The case k = 3
 
 **Theorem.** f_sES(3) = 10. So the answer to Question 5.4 is yes for k = 3.
 
@@ -71,7 +79,7 @@ counts the labelled 3-graphs on {0,…,n−1} with these properties directly. Th
 10; 132 800; 16 059 610; 130 510 800; 28 785 540. Hence every such labelled graph is isomorphic to
 exactly one listed graph.
 
-## Check it
+## Check the case k = 3
 
     sh run_checks.sh
 
@@ -84,11 +92,13 @@ they give the same numbers.
 
 ## Novelty
 
-We found no earlier answer to Question 5.4 for k = 3. We looked at the paper below, at the works
-citing it (OpenAlex and Semantic Scholar, December 2026: Barbosa arXiv:2612.16926 and Xu
-arXiv:2612.34718, both on Property O), at arXiv and general web searches for the property's names,
-and at GitHub code search. This does not prove that nobody settled this case before; the authors
-may consider it easy.
+We found no earlier answer to Question 5.4, for k = 3 or for large k. We looked at the arXiv
+versions 1 to 3 of the paper below (version 3, of 1 October 2026, still asks the question; we could
+not read the journal text itself), at the works citing it (OpenAlex and Semantic Scholar, December
+2026: Barbosa arXiv:2612.16926 and Xu arXiv:2612.34718, both on Property O), at arXiv and general
+web searches for the property's names, and at GitHub (code search for k = 3, repository search for
+large k). This does not prove that nobody settled these cases before; the authors may consider them
+easy.
 
 ## Source
 

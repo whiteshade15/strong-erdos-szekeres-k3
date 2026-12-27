@@ -1,0 +1,23 @@
+k with M(k,q)<C((k-1)^2+1,k), 3<=k<300: 34 .. 299 contiguous True
+witness q for k=34,50,100: 40 62 125
+r=0.83593  R(100)=0.0067
+blocks (3, 2) k 3 monotone 1
+blocks (3, 3) k 3 monotone 2
+blocks (5, 2) k 3 monotone 10
+blocks (4, 3, 3) k 4 monotone 1
+blocks (4, 4, 3) k 4 monotone 2
+blocks (5, 3, 4) k 4 monotone 6
+k 2 fails for every q; min M/C = 2.0 q 2
+k 3 fails for every q; min M/C = 1.1 q 3
+k 4 fails for every q; min M/C = 1.0047619047619047 q 4
+k 31 fails for every q; min M/C = 1.0 q 31
+k 32 fails for every q; min M/C = 1.0 q 32
+k 33 fails for every q; min M/C = 1.0 q 33
+k 34 beats, q 40 M/C 0.9830361999161192
+k 35 beats, q 42 M/C 0.9410718897061806
+k 50 beats, q 60 M/C 0.12103666970986354
+k 100 beats, q 123 M/C 5.594534945748701e-05
+k 299 beats, q 372 M/C 1.1604605569133762e-19
+34..299 all beat; 2..33 all fail for every q>=k
+k 33 optimised t, q>k: ratio 1.053025288631243 q 38
+k 32 optimised t, q>k: ratio 1.1660287801077605 q 36
