@@ -1,0 +1,34 @@
+== Lemma 2: a vertex of degree 1 or 2 can always be inserted
+d=1 configurations=2 not_extendable=0
+d=2 configurations=90 not_extendable=0
+== Controls: K5 (STRONG), K5 minus an edge (BAD), K6 (STRONG), K4 (BAD)
+STRONG
+BAD x: 0 1 2 3 4 | y: 2 1 4 0 3
+STRONG
+BAD x: 0 1 2 3 | y: 1 3 0 2
+graphs=4 strong=2
+== n=5
+graphs=1 strong=0
+certificates verified: 1
+classes=1 distinct=1 labelled=10 inputs_ok=yes
+n=5 labelled=10
+== n=6
+graphs=241 strong=0
+certificates verified: 241
+classes=241 distinct=241 labelled=132800 inputs_ok=yes
+n=6 labelled=132800
+== n=7
+graphs=3639 strong=0
+certificates verified: 3639
+classes=3639 distinct=3639 labelled=16059610 inputs_ok=yes
+n=7 labelled=16059610
+== n=8
+graphs=3819 strong=0
+certificates verified: 3819
+classes=3819 distinct=3819 labelled=130510800 inputs_ok=yes
+n=8 labelled=130510800
+== n=9
+graphs=147 strong=0
+certificates verified: 147
+classes=147 distinct=147 labelled=28785540 inputs_ok=yes
+n=9 labelled=28785540
